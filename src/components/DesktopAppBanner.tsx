@@ -70,6 +70,12 @@ const DesktopAppBanner: React.FC = () => {
               </span>
               <span
                 className="inline-flex items-center rounded-full px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em]"
+                style={{ background: 'rgba(82,176,67,0.12)', border: '1px solid rgba(82,176,67,0.4)', color: '#52b043' }}
+              >
+                XBOX
+              </span>
+              <span
+                className="inline-flex items-center rounded-full px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em]"
                 style={{ background: 'rgba(102,192,244,0.12)', border: '1px solid rgba(102,192,244,0.35)', color: '#66c0f4' }}
               >
                 STEAM

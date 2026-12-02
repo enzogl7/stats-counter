@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/7e910fb2-8c15-4ea1-9caf-0161f14d7c89
   <br>
   Death counters, trophy counters and OBS integrations.
   <br>
-  Automatic trophy tracking for PSN, Steam and RetroAchievements with <a href="https://www.statscounter.pro/en/desktop-app">StatsCounter Desktop</a>.
+  Automatic trophy tracking for PSN, Steam, Xbox and RetroAchievements with <a href="https://www.statscounter.pro/en/desktop-app">StatsCounter Desktop</a>.
 </p>
 
 <p align="center">
@@ -63,6 +63,7 @@ Na versão web (grátis), você atualiza o contador com um clique ou atalho de t
 | Atualizações automáticas | ❌ | ✅ |
 | Contador de troféus automático (PSN: PS5 e PS4) | ❌ | ✅ |
 | Contador de conquistas automático (Steam) | ❌ | ✅ |
+| Contador de conquistas automático (Xbox) | ❌ | ✅ |
 | Contador de conquistas automático (RetroAchievements) | ❌ | ✅ |
 | Banner de conquista Steam no OBS | ❌ | ✅ |
 | Card de perfil PSN no OBS | ❌ | ✅ |
@@ -76,7 +77,7 @@ Na versão web (grátis), você atualiza o contador com um clique ou atalho de t
 
 # StatsCounter Desktop
 
-O **StatsCounter Desktop** é um **contador de troféus automático para OBS**, para Windows, Linux e macOS (Apple Silicon). Conecte sua conta da PSN, Steam ou RetroAchievements e o contador da live atualiza sozinho a cada troféu ou conquista, mesmo com o app minimizado, sem placa de captura e sem comandos no chat.
+O **StatsCounter Desktop** é um **contador de troféus automático para OBS**, para Windows, Linux e macOS (Apple Silicon). Conecte sua conta da PSN, Steam, Xbox ou RetroAchievements e o contador da live atualiza sozinho a cada troféu ou conquista, mesmo com o app minimizado, sem placa de captura e sem comandos no chat.
 
 ## Recursos do Desktop
 
@@ -87,11 +88,13 @@ O **StatsCounter Desktop** é um **contador de troféus automático para OBS**, 
 - **Card de troféus do jogo (PSN) no OBS:** os troféus de um jogo separados por tipo, com quanto falta ou quanto já foi ganho, porcentagem concluída e último troféu com raridade, atualizando sozinho.
 - **Gameplay Timer no OBS:** o tempo total de jogo na live, com nome do jogo e objetivo, iniciar e pausar por atalho global, estilos Simples e Compacto e pausa automática ao fechar o app ou suspender o PC.
 - **Temas com a cara de cada jogo:** os mesmos temas de jogos da versão web, mas no app cada um tem formato, moldura e fonte próprios.
+- **Conquistas do Xbox:** entre com a conta Microsoft, escolha o jogo e o contador mostra as conquistas ganhas e o total, de Xbox One, Series, PC e 360, também no aviso do chat e no `!trofeus`.
 - **RetroAchievements:** conquistas de jogos retrô e emuladores no mesmo contador.
 - **Bot de chat Twitch e Kick:** avisa no chat quando o contador de mortes ou troféus sobe, e responde a `!mortes` e `!trofeus` com a contagem atual. Mensagens e comandos personalizáveis.
 - **TikTok Live Studio:** todos os widgets funcionam no TikTok Live Studio, com o botão "Gerar URL para o TikTok Live Studio" em cada widget.
 - **Hotkeys globais:** conte mortes sem tirar a mão do controle, com o jogo em tela cheia e o app minimizado.
 - **Cronômetro e último troféu:** tempo entre um troféu e outro, data da última conquista e nome do último troféu com a raridade no widget; cronômetro também no contador de mortes e animação especial ao chegar em 100%.
+- **Cores do app do seu jeito:** tema Personalizado com paletas prontas (Roxo, Verde, Vermelho e Dourado) ou as suas cores de destaque, segunda cor e fundo, com prévia ao vivo.
 - **Personalização total:** fonte (inclusive as instaladas no seu PC), cores, sombra, posição, imagens ou GIFs próprios como ícone e estilo do texto (fração, barra de progresso ou porcentagem).
 - Atualizações automáticas do app.
 
@@ -171,6 +174,7 @@ In the free web version, you update the counter with a click or a keyboard short
 | Auto updates | ❌ | ✅ |
 | Automatic trophy counter (PSN: PS5 and PS4) | ❌ | ✅ |
 | Automatic achievement counter (Steam) | ❌ | ✅ |
+| Automatic achievement counter (Xbox) | ❌ | ✅ |
 | Automatic achievement counter (RetroAchievements) | ❌ | ✅ |
 | Steam achievement banner in OBS | ❌ | ✅ |
 | PSN profile card in OBS | ❌ | ✅ |
@@ -184,7 +188,7 @@ In the free web version, you update the counter with a click or a keyboard short
 
 # StatsCounter Desktop
 
-**StatsCounter Desktop** is an **automatic trophy counter for OBS**, for Windows, Linux and macOS (Apple Silicon). Connect your PSN, Steam or RetroAchievements account and your stream's counter updates on its own with every trophy or achievement, even while minimized, with no capture card and no chat commands.
+**StatsCounter Desktop** is an **automatic trophy counter for OBS**, for Windows, Linux and macOS (Apple Silicon). Connect your PSN, Steam, Xbox or RetroAchievements account and your stream's counter updates on its own with every trophy or achievement, even while minimized, with no capture card and no chat commands.
 
 ## Desktop Features
 
@@ -195,11 +199,13 @@ In the free web version, you update the counter with a click or a keyboard short
 - **PSN game trophies card in OBS:** one game's trophies split by type, showing how many are left or earned, completion percentage and the latest trophy with its rarity, updating on its own.
 - **Gameplay Timer in OBS:** your total play time on stream, with the game name and a goal, start and pause with a global shortcut, Simple and Compact styles, and automatic pause when the app closes or the PC goes to sleep.
 - **Themes that look like each game:** the same game themes as the web version, but in the app each one has its own shape, frame and font.
+- **Xbox achievements:** sign in with your Microsoft account, pick the game and the counter shows unlocked and total achievements for Xbox One, Series, PC and 360, also in the chat alert and `!trofeus`.
 - **RetroAchievements:** retro and emulator achievements in the same counter.
 - **Twitch and Kick chat bot:** posts in chat when your death or trophy counter goes up, and replies to `!deaths` and `!trophies` with the current count. Messages and commands are customizable.
 - **TikTok Live Studio:** every widget works in TikTok Live Studio, with a "Generate URL for TikTok Live Studio" button on each widget.
 - **Global hotkeys:** count deaths without letting go of the controller, with the game fullscreen and the app minimized.
 - **Timer and latest trophy:** time between trophies, date of the last one and the latest trophy name with its rarity, right in the widget; a timer on the death counter too and a special animation when you hit 100%.
+- **App colors your way:** a Custom theme with ready-made palettes (Purple, Green, Red and Gold) or your own accent, second color and background, with a live preview.
 - **Full customization:** font (including the ones installed on your PC), colors, shadow, position, your own images or GIFs as icons, and text style (fraction, progress bar or percentage).
 - Automatic app updates.
 

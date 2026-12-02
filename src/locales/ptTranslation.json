@@ -92,7 +92,7 @@
     "title": "O app desktop do StatsCounter chegou",
     "description": "Agora você pode levar o StatsCounter para o desktop e usar hotkeys mesmo com o app minimizado ou enquanto estiver em outra janela.",
     "complement": "Além da praticidade no controle da live, essa nova versão também abre espaço para recursos avançados como personalização total do widget e muitas outras novidades.",
-    "banner_text": "Novo no app desktop: Gameplay Timer, o seu tempo de jogo na live. Além de hotkeys globais, personalização total e sincronização direta com PSN, Steam, RetroAchievements, Twitch e Kick.",
+    "banner_text": "Novo no app desktop: integração com o Xbox e cores do app do seu jeito. Além do Gameplay Timer, hotkeys globais, personalização total e sincronização direta com PSN, Steam, Xbox, RetroAchievements, Twitch e Kick.",
     "highlight_hotkeys": "Hotkeys funcionando mesmo com o app minimizado e com você em outra janela.",
     "highlight_focus": "Mais praticidade para controlar tudo sem depender do navegador aberto.",
     "highlight_features": "Uma base desktop pronta para receber customização completa do widget e diversos novos recursos.",
@@ -105,13 +105,13 @@
     "title_1": "Contador de troféus ",
     "title_accent": "automático",
     "title_2": " para OBS.",
-    "description": "Conecte sua conta da PSN, Steam ou RetroAchievements e o StatsCounter Desktop atualiza o contador da sua live sozinho a cada troféu ou conquista, mesmo com o app minimizado.",
+    "description": "Conecte sua conta da PSN, Steam, Xbox ou RetroAchievements e o StatsCounter Desktop atualiza o contador da sua live sozinho a cada troféu ou conquista, mesmo com o app minimizado.",
     "works_with": "Funciona no OBS, Streamlabs e TikTok Live Studio",
     "runs_on": "Windows · Linux · macOS (Apple Silicon)",
     "seo": {
-      "title": "Contador de Troféus Automático para OBS | PSN, Steam e RetroAchievements",
-      "description": "App para Windows, Linux e macOS que sincroniza com PSN (PS5 e PS4), Steam e RetroAchievements e atualiza sozinho o contador de troféus e conquistas da sua live no OBS e no TikTok Live Studio.",
-      "keywords": "contador de troféus automático, trophy tracker OBS, rastreador de troféus PS5, contador de troféus PSN OBS, contador de conquistas Steam OBS, banner de conquista Steam OBS, card de perfil PSN OBS, troféus restantes PSN OBS, conjuntos de conquistas Steam OBS, RetroAchievements OBS, contador de mortes TikTok Live Studio, contador de troféus TikTok Live Studio, contador de platina OBS, gameplay timer OBS, cronômetro de tempo de jogo OBS, stats counter desktop"
+      "title": "Contador de Troféus Automático para OBS | PSN, Steam, Xbox e RetroAchievements",
+      "description": "App para Windows, Linux e macOS que sincroniza com PSN (PS5 e PS4), Steam, Xbox e RetroAchievements e atualiza sozinho o contador de troféus e conquistas da sua live no OBS e no TikTok Live Studio.",
+      "keywords": "contador de troféus automático, trophy tracker OBS, rastreador de troféus PS5, contador de troféus PSN OBS, contador de conquistas Steam OBS, banner de conquista Steam OBS, card de perfil PSN OBS, troféus restantes PSN OBS, conjuntos de conquistas Steam OBS, RetroAchievements OBS, contador de conquistas Xbox OBS, contador de mortes TikTok Live Studio, contador de troféus TikTok Live Studio, contador de platina OBS, gameplay timer OBS, cronômetro de tempo de jogo OBS, stats counter desktop"
     },
     "video": {
       "title_1": "Veja ",
@@ -140,6 +140,10 @@
         {
           "q": "Funciona com PS4 e jogos retrô?",
           "a": "Sim. A sincronização com a PSN acompanha os troféus da sua conta, de PS5 e PS4. Para jogos retrô e emuladores, conecte sua conta do RetroAchievements."
+        },
+        {
+          "q": "Funciona com conquistas do Xbox?",
+          "a": "Sim, desde a versão 1.7.5. Em Integrações > Xbox, entre com a sua conta Microsoft (sem token nem chave para copiar) e escolha o jogo. O contador mostra as conquistas ganhas e o total do jogo, vale para jogos de Xbox One, Series, PC e 360, e se atualiza a cada minuto enquanto o app estiver aberto. A conquista nova também aparece no aviso do chat da Twitch e da Kick. Um widget de Gamerscore está a caminho."
         },
         {
           "q": "Dá para mostrar na live quantos troféus faltam para platinar?",
@@ -193,12 +197,14 @@
       "hotkeys_title": "Hotkeys globais de verdade",
       "hotkeys_description": "As hotkeys continuam funcionando mesmo com o app minimizado e sem depender da aba do navegador ficar aberta.",
       "hotkeys_demo_hint": "Aperte as setas do teclado ou clique nas teclas para testar.",
-      "platform_sync_title": "Sincronização com PSN, Steam e RetroAchievements",
-      "platform_sync_description": "Conecte sua conta da PSN, Steam ou RetroAchievements para monitorar troféus e conquistas e manter o contador atualizado automaticamente, mesmo com o app minimizado.",
+      "platform_sync_title": "Sincronização com PSN, Steam, Xbox e RetroAchievements",
+      "platform_sync_description": "Conecte sua conta da PSN, Steam, Xbox ou RetroAchievements para monitorar troféus e conquistas e manter o contador atualizado automaticamente, mesmo com o app minimizado.",
       "psn_sync_title": "Sincronização com a PSN",
       "psn_sync_description": "Conecte sua conta da PSN para criar um contador exclusivo de um jogo, monitorar os troféus e atualizar automaticamente enquanto o app estiver aberto, mesmo minimizado.",
       "steam_sync_title": "Sincronização com a Steam",
       "steam_sync_description": "Conecte sua conta da Steam para acompanhar as conquistas de qualquer jogo e manter o contador atualizado automaticamente enquanto o app estiver rodando em segundo plano.",
+      "xbox_sync_title": "Sincronização com o Xbox",
+      "xbox_sync_description": "Entre com a sua conta Microsoft, sem token nem chave para copiar, e escolha o jogo. O contador mostra as conquistas ganhas e o total, de jogos de Xbox One, Series, PC e 360, e se atualiza sozinho a cada minuto.",
       "retroachievements_sync_title": "Sincronização com o RetroAchievements",
       "retroachievements_sync_description": "Conecte sua conta do RetroAchievements para acompanhar as conquistas retrô e manter o contador atualizado automaticamente enquanto o app estiver rodando em segundo plano.",
       "timer_title": "Cronômetro e último troféu no widget",
@@ -222,6 +228,9 @@
       "gameplay_timer_title": "Gameplay Timer",
       "gameplay_timer_description": "Mostre na live quanto tempo você já jogou um jogo, com um objetivo se quiser (ex.: Platina). Você inicia e pausa pelo card ou por um atalho global, sem sair do jogo, e na live seguinte o timer continua de onde parou. Já tem horas no jogo? É só informar. São dois estilos, Simples e Compacto, com fonte, cores e sombra do seu jeito. E nada de tempo fantasma: ele pausa sozinho quando você fecha o app ou o PC entra em suspensão.",
       "gameplay_timer_alt": "Gameplay Timer nos estilos Simples e Compacto, rodando e pausado, um deles com fonte e cores personalizadas",
+      "xbox_title": "Conquistas do Xbox no contador",
+      "xbox_description": "Agora o contador de troféus também acompanha as suas conquistas do Xbox, como já faz com PSN, Steam e RetroAchievements. É só entrar com a sua conta Microsoft numa janela de login e escolher o jogo: o widget mostra as conquistas ganhas e o total, de jogos de Xbox One, Series, PC e 360. Ganhou uma conquista, o contador sobe sozinho, e ela aparece no aviso do chat da Twitch e da Kick e no !trofeus.",
+      "xbox_alt": "Aba Xbox nas integrações do app, com a conta conectada e um jogo vinculado",
       "twitch_title": "Reações do chat da Twitch e Kick em tempo real",
       "twitch_description": "Conecte sua conta da Twitch ou da Kick ao bot do StatsCounter e ele envia uma mensagem no chat toda vez que seu contador de morte ou troféu aumentar. Escolha quais widgets disparam o aviso e personalize as mensagens do jeito que quiser. As mesmas funcionalidades nas duas plataformas.",
       "twitch_demo_hint": "Apenas uma prévia interativa — nada aqui é salvo ou enviado para a Twitch. Clique no + de qualquer contador para ver a mensagem aparecer no chat.",
@@ -245,6 +254,12 @@
       "description": "Os temas de jogos também existem na versão web, mas no app cada um ganha formato, moldura e fonte próprios: Elden Ring, Dark Souls, Bloodborne, Hollow Knight, Persona e mais.",
       "alt": "Os 11 temas de jogos do app desktop"
     },
+    "app_colors": {
+      "title_1": "Cores do app ",
+      "title_accent": "do seu jeito",
+      "description": "Além do tema Padrão e da Edição GTA VI, o app ganhou o tema Personalizado: você escolhe as cores da interface e monta o seu próprio visual. Comece por uma das paletas prontas (Roxo, Verde, Vermelho e Dourado) ou ajuste a cor de destaque, a segunda cor e, se quiser, o fundo. O app muda na hora enquanto você escolhe, e o texto continua legível com qualquer cor.",
+      "alt": "Configurações do app com o tema Personalizado na paleta Verde: paletas prontas, cor de destaque, segunda cor e fundo"
+    },
     "streamers": {
       "section_title_1": "Streamers que ",
       "section_title_accent": "já",
@@ -262,6 +277,10 @@
       "roadmap_title": "Vem por aí",
       "roadmap_note": "Tem uma ideia para o app? Mande para",
       "versions": [
+        { "version": "1.7.5", "date": "2026-12-02", "items": [
+          { "text": "Integração com o Xbox: suas conquistas de Xbox One, Series, PC e 360 no contador, no aviso do chat e no !trofeus." },
+          { "text": "Cores do app personalizadas: tema Personalizado com paletas prontas, cor de destaque, segunda cor e fundo." }
+        ] },
         { "version": "1.7.4", "date": "2026-11-23", "items": [
           { "text": "Gameplay Timer: o tempo total de jogo na live, com iniciar e pausar por atalho e estilos Simples e Compacto." }
         ] },
@@ -283,19 +302,14 @@
           { "text": "Card de troféus do jogo (PSN): quanto falta de cada tipo de troféu, ao vivo no OBS.", "supporter": true },
           { "text": "Dashboard em abas, com uma aba só com os cards que você usa." },
           { "text": "Nome do troféu em jogos de PS3, PS4 e PS Vita, com a raridade." }
-        ] },
-        { "version": "1.6.0", "date": "2026-10-31", "items": [
-          { "text": "Os 11 temas de jogos redesenhados, com formato, moldura e fonte de cada jogo." },
-          { "text": "Cards do dashboard iguais ao widget do OBS." }
         ] }
       ],
       "roadmap": [
+        { "text": "Widget de Gamerscore do Xbox: a sua pontuação do Xbox na live." },
         { "text": "Pausa geral e timers por DLC no Gameplay Timer." },
         { "text": "Modo caçador: o troféu que você está caçando na tela, com comemoração quando sair." },
         { "text": "Novos comandos de chat de troféu na Twitch: !progresso, !ultimo e !sessao." },
-        { "text": "Conquistas mais rápidas no contador, começando pela Steam." },
-        { "text": "Cores do app personalizadas: escolha as cores da interface e monte o seu próprio tema." },
-        { "text": "Integração com o Xbox." }
+        { "text": "Conquistas mais rápidas no contador, começando pela Steam." }
       ]
     }
   },

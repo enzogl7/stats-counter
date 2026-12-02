@@ -26,6 +26,10 @@ import psnGameCardPt from '../assets/psn-game-card-pt.jpg';
 import psnGameCardEn from '../assets/psn-game-card-en.jpg';
 import gameplayTimerPt from '../assets/gameplay-timer-pt.jpg';
 import gameplayTimerEn from '../assets/gameplay-timer-en.jpg';
+import appColorsPt from '../assets/app-colors-pt.jpg';
+import appColorsEn from '../assets/app-colors-en.jpg';
+import xboxPt from '../assets/xbox-pt.jpg';
+import xboxEn from '../assets/xbox-en.jpg';
 import gameThemes from '../assets/game-themes.jpg';
 import Footer from './Footer';
 import TwitchChatDemoCard from './TwitchChatDemoCard';
@@ -460,9 +464,18 @@ const DesktopAppLanding: React.FC = () => {
       title: t('desktop_app_landing.current_features.gameplay_timer_title'),
       description: t('desktop_app_landing.current_features.gameplay_timer_description'),
       chip: 'GLOBAL',
-      isNew: true,
       images: [isPortuguese ? gameplayTimerPt : gameplayTimerEn],
       alts: [t('desktop_app_landing.current_features.gameplay_timer_alt')],
+      wide: true,
+    },
+    {
+      index: '10',
+      title: t('desktop_app_landing.current_features.xbox_title'),
+      description: t('desktop_app_landing.current_features.xbox_description'),
+      chip: 'XBOX',
+      isNew: true,
+      images: [isPortuguese ? xboxPt : xboxEn],
+      alts: [t('desktop_app_landing.current_features.xbox_alt')],
       wide: true,
     }
   ];
@@ -698,6 +711,7 @@ const DesktopAppLanding: React.FC = () => {
                 <div className="flex flex-wrap gap-1.5">
                   <span className="dal-chip" style={{ color: '#9bd1ff' }}>PSN</span>
                   <span className="dal-chip" style={{ color: '#66c0f4' }}>STEAM</span>
+                  <span className="dal-chip" style={{ color: '#52b043' }}>XBOX</span>
                   <span className="dal-chip" style={{ color: '#ffcc00' }}>RETROACHIEVEMENTS</span>
                 </div>
               </div>
@@ -710,7 +724,7 @@ const DesktopAppLanding: React.FC = () => {
                 {t('desktop_app_landing.current_features.platform_sync_description')}
               </p>
 
-              <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
                 <div className="dal-sub-card">
                   <span className="dal-mono text-[10px] font-bold tracking-[0.14em]" style={{ color: '#9bd1ff' }}>PSN</span>
                   <p className="mt-2 text-sm" style={{ color: 'var(--ink-3)', lineHeight: 1.7 }}>
@@ -721,6 +735,12 @@ const DesktopAppLanding: React.FC = () => {
                   <span className="dal-mono text-[10px] font-bold tracking-[0.14em]" style={{ color: '#66c0f4' }}>STEAM</span>
                   <p className="mt-2 text-sm" style={{ color: 'var(--ink-3)', lineHeight: 1.7 }}>
                     {t('desktop_app_landing.current_features.steam_sync_description')}
+                  </p>
+                </div>
+                <div className="dal-sub-card">
+                  <span className="dal-mono text-[10px] font-bold tracking-[0.14em]" style={{ color: '#52b043' }}>XBOX</span>
+                  <p className="mt-2 text-sm" style={{ color: 'var(--ink-3)', lineHeight: 1.7 }}>
+                    {t('desktop_app_landing.current_features.xbox_sync_description')}
                   </p>
                 </div>
                 <div className="dal-sub-card">
@@ -822,6 +842,35 @@ const DesktopAppLanding: React.FC = () => {
                 <img
                   src={gameThemes}
                   alt={t('desktop_app_landing.game_themes.alt')}
+                  loading="lazy"
+                  className="block w-full rounded-[10px] object-cover"
+                />
+              </button>
+            </div>
+          </div>
+        </motion.section>
+
+        {/* ── App colors ── */}
+        <motion.section className="mt-4" {...fadeUpView(0)}>
+          <div className="dal-glass-card grid items-center gap-8 md:grid-cols-[2fr_3fr]">
+            <div>
+              <h2 className="dal-h2">
+                {t('desktop_app_landing.app_colors.title_1')}
+                <span className="dal-accent">{t('desktop_app_landing.app_colors.title_accent')}</span>
+              </h2>
+              <p className="mt-3 text-base" style={{ color: 'var(--ink-2)', lineHeight: 1.75 }}>
+                {t('desktop_app_landing.app_colors.description')}
+              </p>
+            </div>
+            <div className="dal-image-frame p-1.5">
+              <button
+                type="button"
+                onClick={() => openImagePreview(isPortuguese ? appColorsPt : appColorsEn, t('desktop_app_landing.app_colors.alt'))}
+                className="dal-preview-btn block w-full overflow-hidden rounded-[10px]"
+              >
+                <img
+                  src={isPortuguese ? appColorsPt : appColorsEn}
+                  alt={t('desktop_app_landing.app_colors.alt')}
                   loading="lazy"
                   className="block w-full rounded-[10px] object-cover"
                 />
