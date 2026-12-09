@@ -48,7 +48,7 @@ const head = ({ url, htmlLang, price }, d) => {
           url,
           inLanguage: htmlLang,
           description: d.seo.description,
-          featureList: [f.psn_sync_title, f.steam_sync_title, f.xbox_sync_title, f.retroachievements_sync_title, f.steam_banner_title, f.psn_profile_title, f.psn_game_card_title, f.gameplay_timer_title, f.xbox_title, d.game_themes.title_1 + d.game_themes.title_accent, f.twitch_title, f.hotkeys_title, f.timer_title, f.customization_title, d.app_colors.title_1 + d.app_colors.title_accent],
+          featureList: [f.psn_sync_title, f.steam_sync_title, f.xbox_sync_title, f.retroachievements_sync_title, f.steam_banner_title, f.psn_profile_title, f.psn_game_card_title, f.gameplay_timer_title, f.xbox_title, f.trophy_hunt_title, d.game_themes.title_1 + d.game_themes.title_accent, f.twitch_title, f.hotkeys_title, f.timer_title, f.customization_title, d.app_colors.title_1 + d.app_colors.title_accent],
           offers: { '@type': 'Offer', price: price.value, priceCurrency: price.currency },
           creator: { '@type': 'Person', name: 'Enzo Lima' },
         },
@@ -95,6 +95,7 @@ const body = (d) => {
       ${section(f.psn_game_card_title, f.psn_game_card_description)}
       ${section(f.gameplay_timer_title, f.gameplay_timer_description)}
       ${section(f.xbox_title, f.xbox_description)}
+      ${section(f.trophy_hunt_title, f.trophy_hunt_description)}
       ${section(d.game_themes.title_1 + d.game_themes.title_accent, d.game_themes.description)}
       ${section(d.app_colors.title_1 + d.app_colors.title_accent, d.app_colors.description)}
       <h2>${esc(d.changelog.title_1 + d.changelog.title_accent + d.changelog.title_2)}</h2>

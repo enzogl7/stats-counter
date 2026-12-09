@@ -92,7 +92,7 @@
     "title": "The StatsCounter desktop app has arrived",
     "description": "You can now bring StatsCounter to the desktop and use hotkeys even while the app is minimized or while you are working in another window.",
     "complement": "Alongside more practical stream control, this release also opens the door for advanced features like full widget customization and many more additions.",
-    "banner_text": "New in the desktop app: Xbox integration and app colors your way. Plus the Gameplay Timer, global hotkeys, full customization, and direct sync with PSN, Steam, Xbox, RetroAchievements, Twitch, and Kick.",
+    "banner_text": "New: Trophy hunt, the trophy you're hunting on stream, with progress and a celebration. The desktop app updates your counters on its own with PSN, Steam, Xbox and RetroAchievements, with global hotkeys and ready-made OBS widgets.",
     "highlight_hotkeys": "Hotkeys working even while the app is minimized and you are in another window.",
     "highlight_focus": "More practical control without depending on the browser staying open.",
     "highlight_features": "A desktop foundation ready for full widget customization and many more features.",
@@ -111,7 +111,7 @@
     "seo": {
       "title": "Automatic Trophy Counter for OBS | PSN, Steam, Xbox & RetroAchievements",
       "description": "Windows, Linux and macOS app that syncs with PSN (PS5 and PS4), Steam, Xbox and RetroAchievements and automatically updates the trophy and achievement counter on your stream in OBS and TikTok Live Studio.",
-      "keywords": "automatic trophy counter, trophy tracker OBS, PS5 trophy tracker, PSN trophy counter OBS, Steam achievement counter OBS, Steam achievement banner OBS, PSN profile card OBS, PSN trophies left OBS, Steam achievement sets OBS, RetroAchievements OBS, Xbox achievement counter OBS, TikTok Live Studio death counter, TikTok Live Studio trophy counter, platinum tracker OBS, gameplay timer OBS, play time timer OBS, stats counter desktop"
+      "keywords": "automatic trophy counter, trophy tracker OBS, PS5 trophy tracker, PSN trophy counter OBS, Steam achievement counter OBS, Steam achievement banner OBS, PSN profile card OBS, PSN trophies left OBS, Steam achievement sets OBS, RetroAchievements OBS, Xbox achievement counter OBS, TikTok Live Studio death counter, TikTok Live Studio trophy counter, platinum tracker OBS, gameplay timer OBS, play time timer OBS, trophy hunt widget OBS, achievement progress on stream, stats counter desktop"
     },
     "video": {
       "title_1": "See it ",
@@ -148,6 +148,10 @@
         {
           "q": "Can I show on stream how many trophies are left to the platinum?",
           "a": "Yes. The game trophies card shows one game's trophies split by type (bronze, silver, gold and platinum), with how many are left or how many you have earned, the completion percentage and the latest trophy. There is also the PSN profile card, with your level and trophy totals. Both update on their own with every trophy while the app and OBS are open."
+        },
+        {
+          "q": "Can I show on stream the trophy I'm hunting?",
+          "a": "Yes, since version 1.7.6, with the Trophy hunt widget. Pick the game and a trophy or achievement you don't have yet, from PSN, Steam, Xbox, or RetroAchievements, and the widget shows which one it is and, when the platform reports it, your progress. On Steam, it updates as soon as the game saves, if the game runs on the same PC as the app; on the others, every minute, while the app and OBS are open. On PSN, only PS5 games report progress; on Xbox, it comes as a percentage; RetroAchievements doesn't report progress, so the widget shows just the achievement. When it pops, the widget celebrates and stays as \"Unlocked\"."
         },
         {
           "q": "How do I count deaths on stream without letting go of the controller?",
@@ -231,6 +235,9 @@
       "xbox_title": "Xbox achievements in the counter",
       "xbox_description": "The trophy counter now also follows your Xbox achievements, just like it does with PSN, Steam and RetroAchievements. Just sign in with your Microsoft account in a login window and pick the game: the widget shows the achievements you've unlocked and the total, for Xbox One, Series, PC and 360 games. Unlock an achievement and the counter goes up on its own, and it shows up in the Twitch and Kick chat alert and in !trofeus.",
       "xbox_alt": "Xbox tab in the app's integrations, with the account connected and a game linked",
+      "trophy_hunt_title": "Trophy hunt on stream",
+      "trophy_hunt_description": "Pick a trophy or achievement you don't have yet and show on stream what you're hunting, with its icon, name, game, and rarity. When the platform reports progress, the widget shows how much is left (\"187 / 250\" or \"62%\"). When it pops, the widget celebrates with an animation and stays as \"Unlocked\". It works with PSN, Steam, Xbox, and RetroAchievements, using the account you already connected, in a full or compact layout, and you can hide a secret achievement until it pops. Before going live, just test the progress and the unlock.",
+      "trophy_hunt_alt": "Trophy hunt widgets: a GTA VI trophy with progress, the unlock celebration of an Xbox achievement, a Hollow Knight: Silksong Steam achievement, percentage progress, and a secret achievement",
       "twitch_title": "Live Twitch & Kick chat reactions",
       "twitch_description": "Connect your Twitch or Kick account to the StatsCounter bot, and it posts a chat message every time your death or trophy counter goes up. Choose which widgets trigger it and write your own custom messages. Same features on both platforms.",
       "twitch_demo_hint": "Interactive preview only — nothing here is saved or sent to Twitch. Click + on either counter to see it show up in chat.",
@@ -277,6 +284,10 @@
       "roadmap_title": "Coming next",
       "roadmap_note": "Have an idea for the app? Send it to",
       "versions": [
+        { "version": "1.7.6", "date": "2026-12-09", "items": [
+          { "text": "Trophy hunt: the trophy or achievement you're hunting on stream, with progress when the platform reports it and a celebration when it pops." },
+          { "text": "Steam achievement names in the app's language in the counter and the Steam Banner, when the game has a translation." }
+        ] },
         { "version": "1.7.5", "date": "2026-12-02", "items": [
           { "text": "Xbox integration: your Xbox One, Series, PC and 360 achievements in the counter, the chat alert and !trofeus." },
           { "text": "Custom app colors: a Custom theme with ready-made palettes, accent color, second color and background." }
@@ -297,17 +308,11 @@
         { "version": "1.7.1", "date": "2026-11-03", "items": [
           { "text": "Fonts installed on your PC in the death and trophy widgets and in the Steam Banner, with search and preview.", "supporter": true },
           { "text": "Saved widgets grouped by topic." }
-        ] },
-        { "version": "1.7.0", "date": "2026-11-02", "items": [
-          { "text": "Game trophy card (PSN): how many trophies of each type are left, live in OBS.", "supporter": true },
-          { "text": "Tabbed dashboard, with a tab for just the cards you use." },
-          { "text": "Trophy names in PS3, PS4 and PS Vita games, with rarity." }
         ] }
       ],
       "roadmap": [
         { "text": "Xbox Gamerscore widget: your Xbox score on stream." },
         { "text": "Pause all and per-DLC timers in the Gameplay Timer." },
-        { "text": "Hunter mode: the trophy you are hunting on screen, with a celebration when it pops." },
         { "text": "New trophy chat commands on Twitch: !progresso, !ultimo and !sessao." },
         { "text": "Faster achievement detection in the counter, starting with Steam." }
       ]

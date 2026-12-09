@@ -30,6 +30,8 @@ import appColorsPt from '../assets/app-colors-pt.jpg';
 import appColorsEn from '../assets/app-colors-en.jpg';
 import xboxPt from '../assets/xbox-pt.jpg';
 import xboxEn from '../assets/xbox-en.jpg';
+import trophyHuntPt from '../assets/trophy-hunt-pt.jpg';
+import trophyHuntEn from '../assets/trophy-hunt-en.jpg';
 import gameThemes from '../assets/game-themes.jpg';
 import Footer from './Footer';
 import TwitchChatDemoCard from './TwitchChatDemoCard';
@@ -473,9 +475,18 @@ const DesktopAppLanding: React.FC = () => {
       title: t('desktop_app_landing.current_features.xbox_title'),
       description: t('desktop_app_landing.current_features.xbox_description'),
       chip: 'XBOX',
-      isNew: true,
       images: [isPortuguese ? xboxPt : xboxEn],
       alts: [t('desktop_app_landing.current_features.xbox_alt')],
+      wide: true,
+    },
+    {
+      index: '11',
+      title: t('desktop_app_landing.current_features.trophy_hunt_title'),
+      description: t('desktop_app_landing.current_features.trophy_hunt_description'),
+      chip: undefined as string | undefined,
+      isNew: true,
+      images: [isPortuguese ? trophyHuntPt : trophyHuntEn],
+      alts: [t('desktop_app_landing.current_features.trophy_hunt_alt')],
       wide: true,
     }
   ];

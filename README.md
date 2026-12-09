@@ -69,6 +69,7 @@ Na versão web (grátis), você atualiza o contador com um clique ou atalho de t
 | Card de perfil PSN no OBS | ❌ | ✅ |
 | Card de troféus do jogo (PSN) no OBS | ❌ | ✅ |
 | Gameplay Timer (tempo de jogo) no OBS | ❌ | ✅ |
+| Caça ao troféu (troféu que você está caçando, com progresso) no OBS | ❌ | ✅ |
 | Bot de chat Twitch e Kick (`!mortes`, `!trofeus`) | ❌ | ✅ |
 | Widgets no TikTok Live Studio | ❌ | ✅ |
 | Preço | Grátis | Licença vitalícia |
@@ -89,6 +90,7 @@ O **StatsCounter Desktop** é um **contador de troféus automático para OBS**, 
 - **Gameplay Timer no OBS:** o tempo total de jogo na live, com nome do jogo e objetivo, iniciar e pausar por atalho global, estilos Simples e Compacto e pausa automática ao fechar o app ou suspender o PC.
 - **Temas com a cara de cada jogo:** os mesmos temas de jogos da versão web, mas no app cada um tem formato, moldura e fonte próprios.
 - **Conquistas do Xbox:** entre com a conta Microsoft, escolha o jogo e o contador mostra as conquistas ganhas e o total, de Xbox One, Series, PC e 360, também no aviso do chat e no `!trofeus`.
+- **Caça ao troféu no OBS:** escolha um troféu ou conquista que ainda não tem (PSN, Steam, Xbox ou RetroAchievements) e mostre na live o que está caçando, com o progresso quando a plataforma informa e comemoração animada quando ele sai. Layouts completo e compacto.
 - **RetroAchievements:** conquistas de jogos retrô e emuladores no mesmo contador.
 - **Bot de chat Twitch e Kick:** avisa no chat quando o contador de mortes ou troféus sobe, e responde a `!mortes` e `!trofeus` com a contagem atual. Mensagens e comandos personalizáveis.
 - **TikTok Live Studio:** todos os widgets funcionam no TikTok Live Studio, com o botão "Gerar URL para o TikTok Live Studio" em cada widget.
@@ -180,6 +182,7 @@ In the free web version, you update the counter with a click or a keyboard short
 | PSN profile card in OBS | ❌ | ✅ |
 | PSN game trophies card in OBS | ❌ | ✅ |
 | Gameplay Timer (play time) in OBS | ❌ | ✅ |
+| Trophy hunt (the trophy you're hunting, with progress) in OBS | ❌ | ✅ |
 | Twitch and Kick chat bot (`!deaths`, `!trophies`) | ❌ | ✅ |
 | Widgets in TikTok Live Studio | ❌ | ✅ |
 | Price | Free | Lifetime license |
@@ -200,6 +203,7 @@ In the free web version, you update the counter with a click or a keyboard short
 - **Gameplay Timer in OBS:** your total play time on stream, with the game name and a goal, start and pause with a global shortcut, Simple and Compact styles, and automatic pause when the app closes or the PC goes to sleep.
 - **Themes that look like each game:** the same game themes as the web version, but in the app each one has its own shape, frame and font.
 - **Xbox achievements:** sign in with your Microsoft account, pick the game and the counter shows unlocked and total achievements for Xbox One, Series, PC and 360, also in the chat alert and `!trofeus`.
+- **Trophy hunt in OBS:** pick a trophy or achievement you don't have yet (PSN, Steam, Xbox or RetroAchievements) and show on stream what you're hunting, with progress when the platform reports it and an animated celebration when it pops. Full and compact layouts.
 - **RetroAchievements:** retro and emulator achievements in the same counter.
 - **Twitch and Kick chat bot:** posts in chat when your death or trophy counter goes up, and replies to `!deaths` and `!trophies` with the current count. Messages and commands are customizable.
 - **TikTok Live Studio:** every widget works in TikTok Live Studio, with a "Generate URL for TikTok Live Studio" button on each widget.

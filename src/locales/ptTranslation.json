@@ -92,7 +92,7 @@
     "title": "O app desktop do StatsCounter chegou",
     "description": "Agora você pode levar o StatsCounter para o desktop e usar hotkeys mesmo com o app minimizado ou enquanto estiver em outra janela.",
     "complement": "Além da praticidade no controle da live, essa nova versão também abre espaço para recursos avançados como personalização total do widget e muitas outras novidades.",
-    "banner_text": "Novo no app desktop: integração com o Xbox e cores do app do seu jeito. Além do Gameplay Timer, hotkeys globais, personalização total e sincronização direta com PSN, Steam, Xbox, RetroAchievements, Twitch e Kick.",
+    "banner_text": "Novo: Caça ao troféu, o troféu que você está caçando na live, com progresso e comemoração. O app desktop atualiza seus contadores sozinho com PSN, Steam, Xbox e RetroAchievements, com hotkeys globais e widgets prontos para o OBS.",
     "highlight_hotkeys": "Hotkeys funcionando mesmo com o app minimizado e com você em outra janela.",
     "highlight_focus": "Mais praticidade para controlar tudo sem depender do navegador aberto.",
     "highlight_features": "Uma base desktop pronta para receber customização completa do widget e diversos novos recursos.",
@@ -111,7 +111,7 @@
     "seo": {
       "title": "Contador de Troféus Automático para OBS | PSN, Steam, Xbox e RetroAchievements",
       "description": "App para Windows, Linux e macOS que sincroniza com PSN (PS5 e PS4), Steam, Xbox e RetroAchievements e atualiza sozinho o contador de troféus e conquistas da sua live no OBS e no TikTok Live Studio.",
-      "keywords": "contador de troféus automático, trophy tracker OBS, rastreador de troféus PS5, contador de troféus PSN OBS, contador de conquistas Steam OBS, banner de conquista Steam OBS, card de perfil PSN OBS, troféus restantes PSN OBS, conjuntos de conquistas Steam OBS, RetroAchievements OBS, contador de conquistas Xbox OBS, contador de mortes TikTok Live Studio, contador de troféus TikTok Live Studio, contador de platina OBS, gameplay timer OBS, cronômetro de tempo de jogo OBS, stats counter desktop"
+      "keywords": "contador de troféus automático, trophy tracker OBS, rastreador de troféus PS5, contador de troféus PSN OBS, contador de conquistas Steam OBS, banner de conquista Steam OBS, card de perfil PSN OBS, troféus restantes PSN OBS, conjuntos de conquistas Steam OBS, RetroAchievements OBS, contador de conquistas Xbox OBS, contador de mortes TikTok Live Studio, contador de troféus TikTok Live Studio, contador de platina OBS, gameplay timer OBS, cronômetro de tempo de jogo OBS, widget caça ao troféu OBS, progresso de conquista na live, stats counter desktop"
     },
     "video": {
       "title_1": "Veja ",
@@ -148,6 +148,10 @@
         {
           "q": "Dá para mostrar na live quantos troféus faltam para platinar?",
           "a": "Sim. O card de troféus do jogo mostra os troféus de um jogo separados por tipo (bronze, prata, ouro e platina), com quanto falta ou quanto você já ganhou, a porcentagem concluída e o último troféu. Também tem o card de perfil PSN, com seu nível e o total de troféus. Os dois se atualizam sozinhos a cada troféu enquanto o app e o OBS estiverem abertos."
+        },
+        {
+          "q": "Dá para mostrar na live o troféu que estou caçando?",
+          "a": "Sim, desde a versão 1.7.6, com o widget Caça ao troféu. Você escolhe o jogo e um troféu ou conquista que ainda não tem, de PSN, Steam, Xbox ou RetroAchievements, e o widget mostra qual é e, quando a plataforma informa, o progresso. Na Steam, ele atualiza assim que o jogo salva, se o jogo roda no mesmo PC do app; nas outras, a cada minuto, enquanto o app e o OBS estiverem abertos. Na PSN, só jogos de PS5 informam progresso; no Xbox, ele vem em porcentagem; o RetroAchievements não informa progresso, então o widget mostra só a conquista. Quando ela sai, o widget comemora e fica como \"Conquistado\"."
         },
         {
           "q": "Como contar mortes na live sem tirar a mão do controle?",
@@ -231,6 +235,9 @@
       "xbox_title": "Conquistas do Xbox no contador",
       "xbox_description": "Agora o contador de troféus também acompanha as suas conquistas do Xbox, como já faz com PSN, Steam e RetroAchievements. É só entrar com a sua conta Microsoft numa janela de login e escolher o jogo: o widget mostra as conquistas ganhas e o total, de jogos de Xbox One, Series, PC e 360. Ganhou uma conquista, o contador sobe sozinho, e ela aparece no aviso do chat da Twitch e da Kick e no !trofeus.",
       "xbox_alt": "Aba Xbox nas integrações do app, com a conta conectada e um jogo vinculado",
+      "trophy_hunt_title": "Caça ao troféu na live",
+      "trophy_hunt_description": "Escolha um troféu ou conquista que você ainda não tem e mostre na live o que está caçando, com o ícone, o nome, o jogo e a raridade. Quando a plataforma informa o progresso, o widget mostra quanto falta (\"187 / 250\" ou \"62%\"). Quando ele sai, o widget comemora com uma animação e fica como \"Conquistado\". Funciona com PSN, Steam, Xbox e RetroAchievements, usando a conta que você já conectou, em layout completo ou compacto, e dá para esconder uma conquista secreta até ela sair. Antes da live, é só testar o progresso e o desbloqueio.",
+      "trophy_hunt_alt": "Widgets da caça ao troféu: troféu do GTA VI com progresso, comemoração de uma conquista do Xbox, conquista da Steam do Hollow Knight: Silksong, progresso em porcentagem e uma conquista secreta",
       "twitch_title": "Reações do chat da Twitch e Kick em tempo real",
       "twitch_description": "Conecte sua conta da Twitch ou da Kick ao bot do StatsCounter e ele envia uma mensagem no chat toda vez que seu contador de morte ou troféu aumentar. Escolha quais widgets disparam o aviso e personalize as mensagens do jeito que quiser. As mesmas funcionalidades nas duas plataformas.",
       "twitch_demo_hint": "Apenas uma prévia interativa — nada aqui é salvo ou enviado para a Twitch. Clique no + de qualquer contador para ver a mensagem aparecer no chat.",
@@ -277,6 +284,10 @@
       "roadmap_title": "Vem por aí",
       "roadmap_note": "Tem uma ideia para o app? Mande para",
       "versions": [
+        { "version": "1.7.6", "date": "2026-12-09", "items": [
+          { "text": "Caça ao troféu: o troféu ou conquista que você está caçando na live, com o progresso quando a plataforma informa e comemoração quando sai." },
+          { "text": "Nomes das conquistas da Steam em português no contador e no Banner Steam, quando o jogo tem tradução." }
+        ] },
         { "version": "1.7.5", "date": "2026-12-02", "items": [
           { "text": "Integração com o Xbox: suas conquistas de Xbox One, Series, PC e 360 no contador, no aviso do chat e no !trofeus." },
           { "text": "Cores do app personalizadas: tema Personalizado com paletas prontas, cor de destaque, segunda cor e fundo." }
@@ -297,17 +308,11 @@
         { "version": "1.7.1", "date": "2026-11-03", "items": [
           { "text": "Fontes instaladas no seu PC nos widgets de morte, de troféu e no Banner Steam, com busca e prévia.", "supporter": true },
           { "text": "Widgets salvos separados por tópico." }
-        ] },
-        { "version": "1.7.0", "date": "2026-11-02", "items": [
-          { "text": "Card de troféus do jogo (PSN): quanto falta de cada tipo de troféu, ao vivo no OBS.", "supporter": true },
-          { "text": "Dashboard em abas, com uma aba só com os cards que você usa." },
-          { "text": "Nome do troféu em jogos de PS3, PS4 e PS Vita, com a raridade." }
         ] }
       ],
       "roadmap": [
         { "text": "Widget de Gamerscore do Xbox: a sua pontuação do Xbox na live." },
         { "text": "Pausa geral e timers por DLC no Gameplay Timer." },
-        { "text": "Modo caçador: o troféu que você está caçando na tela, com comemoração quando sair." },
         { "text": "Novos comandos de chat de troféu na Twitch: !progresso, !ultimo e !sessao." },
         { "text": "Conquistas mais rápidas no contador, começando pela Steam." }
       ]
