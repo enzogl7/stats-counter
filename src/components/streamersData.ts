@@ -71,4 +71,9 @@ export const streamers: Streamer[] = [
     url: 'https://www.youtube.com/@oSecundario_',
     avatar: 'https://yt3.googleusercontent.com/Bv64sqPHh2cflBMSe96WbZHELe-tgaQJfBCGh3BbJWh6aRmiv0Hznnefc3CiPUK9G_B9_KUHAEU=s160-c-k-c0x00ffffff-no-rj',
   },
+  {
+    name: 'ohlacraia',
+    url: 'https://www.youtube.com/@ohlacraia',
+    avatar: 'https://yt3.googleusercontent.com/9OSzFz4_dCwYzr-NJmB_H50UdcQBgNd_jiQFiU5CwAd_Cqjc6QziEsplCK1QEGP_zG3NZl3i=s160-c-k-c0x00ffffff-no-rj',
+  },
 ];
